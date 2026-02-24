@@ -1,0 +1,110 @@
+.x {
+    position:absolute;
+    top: 0px;
+    left:0px;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    background: linear-gradient(
+    90deg, 
+    rgba(0, 0, 0, 0.7), /* dark on left */
+    rgba(0, 0, 0, 0)    /* transparent on right */
+  );
+  border-radius: 4px;
+
+}
+.xy img {
+margin: 20px;
+width: 5px;
+height: 1px;
+ z-index: 50;
+ 
+}
+.pt-36.px-14.w-screen.aspect-video.absolute {
+  pointer-events: none; /* clicks pass through */
+}
+
+.login-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* full viewport height */
+  overflow: hidden;
+}
+.x img{
+    height: 60px;
+    width: auto;
+
+}
+.y {
+  position: absolute;
+ top: 100px;
+ left: 300px;
+  transform: translate(-50%, -50%);
+}
+.d {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.6);
+  padding: 80px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.d input {
+  width: 80%;           /* fill the form width */
+  max-width: 300px;      /* optional limit for large screens */
+  padding: 15px 12px;    /* vertical 15px, horizontal 12px → taller inputs */
+  margin: 8px ;        /* spacing between inputs */
+  font-size: 16px;       /* bigger text inside */
+  border-radius: 5px;    /* rounded corners */
+  border: none;
+  background: rgba(255, 255, 255, 0.1); /* semi-transparent */
+  color: white;
+  box-sizing: border-box; /* includes padding in width */
+}
+.d button{
+    width: 80%;
+ background: rgba(234, 3, 3, 0.832); /* semi-transparent */
+   padding: 15px 12px;    /* vertical 15px, horizontal 12px → taller inputs */
+color:white;
+  border-radius: 5px;    /* rounded corners */
+
+
+
+}
+.d p{
+    color: white;
+    font-size: x-large;
+}
+.error {
+   -webkit-text-fill-color: red;
+
+}
+.uuu{
+
+  background-color: black;
+   margin-top: -27em
+}
+.gpt{
+  position:absolute;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE & Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+.m-5{
+  position: absolute;
+ background: linear-gradient(
+    90deg, 
+    rgba(0, 0, 0, 0.7), /* dark on left */
+    rgba(0, 0, 0, 0)    /* transparent on right */
+  );
+}
